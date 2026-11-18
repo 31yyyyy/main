@@ -1,7 +1,7 @@
 {
   "fallbackRarity": 121,
   "filledFromReview": 198,
-  "generatedAt": "2026-11-09T01:45:00Z",
+  "generatedAt": "2026-11-18T06:45:00Z",
   "rarityFloor": {
     "Epic": 5,
     "Exclusive": 30,
@@ -12,7 +12,7 @@
   },
   "schemaVersion": 1,
   "source": "aavalues.trade (via values_builder.py)",
-  "unitCount": 319,
+  "unitCount": 321,
   "units": {
     "ace": {
       "category": "units",
@@ -21,8 +21,8 @@
     },
     "aizen_christmas": {
       "category": "units",
-      "normal": 1700.0,
-      "shiny": 16000.0
+      "normal": 1950.0,
+      "shiny": 18000.0
     },
     "akeno": {
       "category": "units",
@@ -62,17 +62,17 @@
     "alucard": {
       "category": "units",
       "normal": 1800.0,
-      "shiny": 24000.0
+      "shiny": 24500.0
     },
     "alucard_evolved": {
       "category": "units",
       "normal": 1800.0,
-      "shiny": 24000.0
+      "shiny": 24500.0
     },
     "android21": {
       "category": "units",
       "normal": 9750.0,
-      "shiny": 17000.0
+      "shiny": 16500.0
     },
     "angel_devil": {
       "category": "units",
@@ -132,7 +132,7 @@
     "bambietta": {
       "category": "units",
       "normal": 45.0,
-      "shiny": 675.0
+      "shiny": 775.0
     },
     "boa": {
       "category": "units",
@@ -194,6 +194,11 @@
       "normal": 5,
       "shiny": 5
     },
+    "caesar": {
+      "category": "units",
+      "normal": 200.0,
+      "shiny": 450.0
+    },
     "caesarclown": {
       "category": "units",
       "normal": 35.0,
@@ -222,7 +227,7 @@
     "chihiro": {
       "category": "units",
       "normal": 330.0,
-      "shiny": 1400.0
+      "shiny": 1500.0
     },
     "chihiro_evolve": {
       "category": "normal_items",
@@ -232,7 +237,7 @@
     "chihiro_evolved": {
       "category": "units",
       "normal": 330.0,
-      "shiny": 1400.0
+      "shiny": 1500.0
     },
     "chuya": {
       "category": "units",
@@ -312,17 +317,17 @@
     "doflamingo": {
       "category": "units",
       "normal": 145.0,
-      "shiny": 965.0
+      "shiny": 880.0
     },
     "doflamingo_evolved": {
       "category": "units",
       "normal": 145.0,
-      "shiny": 965.0
+      "shiny": 880.0
     },
     "dokuro": {
       "category": "units",
       "normal": 80.0,
-      "shiny": 435.0
+      "shiny": 450.0
     },
     "dokuro_evolve": {
       "category": "normal_items",
@@ -332,7 +337,7 @@
     "dokuro_evolved": {
       "category": "units",
       "normal": 80.0,
-      "shiny": 435.0
+      "shiny": 450.0
     },
     "dominico": {
       "category": "units",
@@ -362,7 +367,7 @@
     "emilia": {
       "category": "units",
       "normal": 315.0,
-      "shiny": 6250.0
+      "shiny": 6500.0
     },
     "erwin_halloween_skin": {
       "category": "unique_items",
@@ -422,12 +427,12 @@
     "frieren": {
       "category": "units",
       "normal": 30.0,
-      "shiny": 265.0
+      "shiny": 300.0
     },
     "frieren_evolved": {
       "category": "units",
       "normal": 30.0,
-      "shiny": 265.0
+      "shiny": 300.0
     },
     "frieren_summer_skin": {
       "category": "unique_items",
@@ -446,18 +451,18 @@
     },
     "future_gohan": {
       "category": "units",
-      "normal": 30000.0,
-      "shiny": 30000.0
+      "normal": 27500.0,
+      "shiny": 55000.0
     },
     "gaku": {
       "category": "units",
       "normal": 35.0,
-      "shiny": 265.0
+      "shiny": 250.0
     },
     "gaku_evolved": {
       "category": "units",
       "normal": 35.0,
-      "shiny": 265.0
+      "shiny": 250.0
     },
     "geto": {
       "category": "units",
@@ -521,8 +526,8 @@
     },
     "gift__comeback_bundle__gift": {
       "category": "gamepass_items",
-      "normal": 3600.0,
-      "shiny": 3600.0
+      "normal": 3500.0,
+      "shiny": 3500.0
     },
     "gift__display_more_pets__gift": {
       "category": "gamepass_items",
@@ -571,8 +576,8 @@
     },
     "gift__summer_bundle_three__gift": {
       "category": "gamepass_items",
-      "normal": 1800.0,
-      "shiny": 1800.0
+      "normal": 1875.0,
+      "shiny": 1875.0
     },
     "gift__summer_bundle_two__gift": {
       "category": "gamepass_items",
@@ -602,12 +607,12 @@
     "gilgamesh": {
       "category": "units",
       "normal": 310.0,
-      "shiny": 2600.0
+      "shiny": 2400.0
     },
     "gilgamesh_evolved": {
       "category": "units",
       "normal": 310.0,
-      "shiny": 2600.0
+      "shiny": 2400.0
     },
     "gilgamesh_halloween_skin": {
       "category": "unique_items",
@@ -746,7 +751,7 @@
     },
     "homura": {
       "category": "units",
-      "normal": 900.0,
+      "normal": 950.0,
       "shiny": 10750.0
     },
     "homura_christmas_skin": {
@@ -756,7 +761,7 @@
     },
     "homura_evolved": {
       "category": "units",
-      "normal": 900.0,
+      "normal": 950.0,
       "shiny": 10750.0
     },
     "homura_halloween_skin": {
@@ -1052,12 +1057,12 @@
     "lelouch": {
       "category": "units",
       "normal": 190.0,
-      "shiny": 2000.0
+      "shiny": 1750.0
     },
     "lelouch_evolved": {
       "category": "units",
       "normal": 190.0,
-      "shiny": 2000.0
+      "shiny": 1750.0
     },
     "levi_school_skin": {
       "category": "unique_items",
@@ -1081,13 +1086,13 @@
     },
     "lucy": {
       "category": "units",
-      "normal": 15.0,
-      "shiny": 1550.0
+      "normal": 10,
+      "shiny": 1600.0
     },
     "lucy_evolved": {
       "category": "units",
       "normal": 70.0,
-      "shiny": 1550.0
+      "shiny": 1600.0
     },
     "luffy_christmas_skin": {
       "category": "unique_items",
@@ -1181,13 +1186,13 @@
     },
     "nagumo": {
       "category": "units",
-      "normal": 165.0,
-      "shiny": 575.0
+      "normal": 100.0,
+      "shiny": 550.0
     },
     "nagumo_evolved": {
       "category": "units",
-      "normal": 165.0,
-      "shiny": 575.0
+      "normal": 100.0,
+      "shiny": 550.0
     },
     "nail": {
       "category": "unique_items",
@@ -1213,6 +1218,11 @@
       "category": "unique_items",
       "normal": 3,
       "shiny": 3
+    },
+    "nokotan": {
+      "category": "units",
+      "normal": 50.0,
+      "shiny": 180.0
     },
     "obito": {
       "category": "units",
@@ -1267,12 +1277,12 @@
     "piccolo_fused": {
       "category": "units",
       "normal": 65.0,
-      "shiny": 1450.0
+      "shiny": 1500.0
     },
     "piccolo_fused_evolved": {
       "category": "units",
       "normal": 65.0,
-      "shiny": 1450.0
+      "shiny": 1500.0
     },
     "pitou_halloween_skin": {
       "category": "unique_items",
@@ -1322,7 +1332,7 @@
     "rikka": {
       "category": "units",
       "normal": 200.0,
-      "shiny": 575.0
+      "shiny": 725.0
     },
     "rikka_evolve": {
       "category": "normal_items",
@@ -1332,22 +1342,22 @@
     "rikka_evolved": {
       "category": "units",
       "normal": 200.0,
-      "shiny": 575.0
+      "shiny": 725.0
     },
     "rin_oku": {
       "category": "units",
-      "normal": 21500.0,
-      "shiny": 26750.0
+      "normal": 19750.0,
+      "shiny": 24000.0
     },
     "roger": {
       "category": "units",
       "normal": 900.0,
-      "shiny": 6800.0
+      "shiny": 7250.0
     },
     "roger_evolved": {
       "category": "units",
       "normal": 900.0,
-      "shiny": 6800.0
+      "shiny": 7250.0
     },
     "rohan": {
       "category": "units",
@@ -1402,17 +1412,17 @@
     "saiki": {
       "category": "units",
       "normal": 1125.0,
-      "shiny": 2500.0
+      "shiny": 2700.0
     },
     "sakamoto": {
       "category": "units",
       "normal": 70.0,
-      "shiny": 350.0
+      "shiny": 380.0
     },
     "sakamoto_evolved": {
       "category": "units",
       "normal": 70.0,
-      "shiny": 350.0
+      "shiny": 380.0
     },
     "sakamoto_summer_skin": {
       "category": "unique_items",
@@ -1441,8 +1451,8 @@
     },
     "shidou": {
       "category": "units",
-      "normal": 1225.0,
-      "shiny": 2550.0
+      "normal": 950.0,
+      "shiny": 1900.0
     },
     "shinji": {
       "category": "units",
@@ -1521,8 +1531,8 @@
     },
     "thorfinn": {
       "category": "units",
-      "normal": 1325.0,
-      "shiny": 3500.0
+      "normal": 2000.0,
+      "shiny": 5000.0
     },
     "toshiro": {
       "category": "units",
@@ -1602,7 +1612,7 @@
     "zabuza": {
       "category": "units",
       "normal": 670.0,
-      "shiny": 18250.0
+      "shiny": 17750.0
     },
     "zoro_halloween_skin": {
       "category": "unique_items",
