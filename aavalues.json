@@ -1,7 +1,7 @@
 {
   "fallbackRarity": 121,
   "filledFromReview": 198,
-  "generatedAt": "2026-11-18T06:45:00Z",
+  "generatedAt": "2026-12-04T06:00:00Z",
   "rarityFloor": {
     "Epic": 5,
     "Exclusive": 30,
@@ -21,8 +21,8 @@
     },
     "aizen_christmas": {
       "category": "units",
-      "normal": 1950.0,
-      "shiny": 18000.0
+      "normal": 2000.0,
+      "shiny": 18500.0
     },
     "akeno": {
       "category": "units",
@@ -72,7 +72,7 @@
     "android21": {
       "category": "units",
       "normal": 9750.0,
-      "shiny": 16500.0
+      "shiny": 16000.0
     },
     "angel_devil": {
       "category": "units",
@@ -101,8 +101,8 @@
     },
     "asta_evolved_christmas_skin": {
       "category": "unique_items",
-      "normal": 10,
-      "shiny": 10
+      "normal": 1.0,
+      "shiny": 1.0
     },
     "asuna_halloween_skin": {
       "category": "unique_items",
@@ -142,12 +142,12 @@
     "boros": {
       "category": "units",
       "normal": 150.0,
-      "shiny": 3250.0
+      "shiny": 3000.0
     },
     "boros_evolved": {
       "category": "units",
       "normal": 150.0,
-      "shiny": 3250.0
+      "shiny": 3000.0
     },
     "boxxo": {
       "category": "units",
@@ -167,12 +167,12 @@
     "buddha": {
       "category": "units",
       "normal": 260.0,
-      "shiny": 1225.0
+      "shiny": 1200.0
     },
     "buddha_evolved": {
       "category": "units",
       "normal": 260.0,
-      "shiny": 1225.0
+      "shiny": 1200.0
     },
     "buggy": {
       "category": "units",
@@ -186,8 +186,8 @@
     },
     "bulma_school_skin": {
       "category": "unique_items",
-      "normal": 10,
-      "shiny": 10
+      "normal": 740.0,
+      "shiny": 740.0
     },
     "bulma_summer_skin": {
       "category": "unique_items",
@@ -311,8 +311,8 @@
     },
     "dio_heaven": {
       "category": "units",
-      "normal": 38500.0,
-      "shiny": 38500.0
+      "normal": 40000.0,
+      "shiny": 40000.0
     },
     "doflamingo": {
       "category": "units",
@@ -371,13 +371,13 @@
     },
     "erwin_halloween_skin": {
       "category": "unique_items",
-      "normal": 10,
-      "shiny": 10
+      "normal": 550.0,
+      "shiny": 550.0
     },
     "erwin_school_skin": {
       "category": "unique_items",
-      "normal": 10,
-      "shiny": 10
+      "normal": 650.0,
+      "shiny": 650.0
     },
     "erza": {
       "category": "units",
@@ -457,12 +457,12 @@
     "gaku": {
       "category": "units",
       "normal": 35.0,
-      "shiny": 250.0
+      "shiny": 180.0
     },
     "gaku_evolved": {
       "category": "units",
       "normal": 35.0,
-      "shiny": 250.0
+      "shiny": 180.0
     },
     "geto": {
       "category": "units",
@@ -526,8 +526,8 @@
     },
     "gift__comeback_bundle__gift": {
       "category": "gamepass_items",
-      "normal": 3500.0,
-      "shiny": 3500.0
+      "normal": 4000.0,
+      "shiny": 4000.0
     },
     "gift__display_more_pets__gift": {
       "category": "gamepass_items",
@@ -646,8 +646,8 @@
     },
     "gojo_halloween_skin": {
       "category": "unique_items",
-      "normal": 7,
-      "shiny": 7
+      "normal": 110.0,
+      "shiny": 110.0
     },
     "gon_adult_halloween_skin": {
       "category": "unique_items",
@@ -847,12 +847,12 @@
     "jellal": {
       "category": "units",
       "normal": 110.0,
-      "shiny": 2200.0
+      "shiny": 2350.0
     },
     "jellal_evolved": {
       "category": "units",
       "normal": 110.0,
-      "shiny": 2200.0
+      "shiny": 2350.0
     },
     "jin_mori": {
       "category": "units",
@@ -876,12 +876,12 @@
     },
     "judar": {
       "category": "units",
-      "normal": 225.0,
+      "normal": 250.0,
       "shiny": 875.0
     },
     "judar_evolved": {
       "category": "units",
-      "normal": 225.0,
+      "normal": 250.0,
       "shiny": 875.0
     },
     "juuzou_halloween_skin": {
@@ -1156,8 +1156,8 @@
     },
     "metal_knight_summer_skin": {
       "category": "unique_items",
-      "normal": 10,
-      "shiny": 10
+      "normal": 1.0,
+      "shiny": 1.0
     },
     "minato": {
       "category": "units",
@@ -1186,18 +1186,18 @@
     },
     "nagumo": {
       "category": "units",
-      "normal": 100.0,
-      "shiny": 550.0
+      "normal": 90.0,
+      "shiny": 475.0
     },
     "nagumo_evolved": {
       "category": "units",
-      "normal": 100.0,
-      "shiny": 550.0
+      "normal": 90.0,
+      "shiny": 475.0
     },
     "nail": {
       "category": "unique_items",
-      "normal": 10,
-      "shiny": 10
+      "normal": 280.0,
+      "shiny": 280.0
     },
     "nami": {
       "category": "units",
@@ -1232,7 +1232,7 @@
     "osaka": {
       "category": "units",
       "normal": 35.0,
-      "shiny": 300.0
+      "shiny": 240.0
     },
     "osaka_evolve": {
       "category": "normal_items",
@@ -1242,17 +1242,17 @@
     "osaka_evolved": {
       "category": "units",
       "normal": 35.0,
-      "shiny": 300.0
+      "shiny": 240.0
     },
     "osaragi": {
       "category": "units",
       "normal": 65.0,
-      "shiny": 340.0
+      "shiny": 260.0
     },
     "osaragi_evolved": {
       "category": "units",
       "normal": 65.0,
-      "shiny": 340.0
+      "shiny": 260.0
     },
     "pain_2": {
       "category": "units",
@@ -1286,8 +1286,8 @@
     },
     "pitou_halloween_skin": {
       "category": "unique_items",
-      "normal": 10,
-      "shiny": 10
+      "normal": 55.0,
+      "shiny": 55.0
     },
     "poseidon": {
       "category": "units",
@@ -1346,8 +1346,8 @@
     },
     "rin_oku": {
       "category": "units",
-      "normal": 19750.0,
-      "shiny": 24000.0
+      "normal": 19000.0,
+      "shiny": 23250.0
     },
     "roger": {
       "category": "units",
@@ -1471,8 +1471,8 @@
     },
     "shusui": {
       "category": "unique_items",
-      "normal": 7,
-      "shiny": 7
+      "normal": 65.0,
+      "shiny": 65.0
     },
     "skull_knight": {
       "category": "units",
@@ -1491,8 +1491,8 @@
     },
     "stain_christmas_skin": {
       "category": "unique_items",
-      "normal": 10,
-      "shiny": 10
+      "normal": 5.0,
+      "shiny": 5.0
     },
     "sukuna_christmas_skin": {
       "category": "unique_items",
@@ -1526,13 +1526,13 @@
     },
     "tengen_2_summer_skin": {
       "category": "unique_items",
-      "normal": 10,
-      "shiny": 10
+      "normal": 1.0,
+      "shiny": 1.0
     },
     "thorfinn": {
       "category": "units",
-      "normal": 2000.0,
-      "shiny": 5000.0
+      "normal": 3000.0,
+      "shiny": 6000.0
     },
     "toshiro": {
       "category": "units",
@@ -1596,8 +1596,8 @@
     },
     "yamamoto_sword": {
       "category": "unique_items",
-      "normal": 10,
-      "shiny": 10
+      "normal": 45.0,
+      "shiny": 45.0
     },
     "yoshino": {
       "category": "units",
